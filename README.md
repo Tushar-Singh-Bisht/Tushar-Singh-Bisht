@@ -193,7 +193,7 @@
 <br clear="both">
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Quantum-Fiend&radius=16&theme=github-dark&area=true&order=5&true_title=true&hide_border=true" height="320" alt="activity-graph graph"  />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tushar-Singh-Bisht&radius=16&theme=github-dark&area=true&order=5&true_title=true&hide_border=true" height="320" alt="activity-graph graph"  />
 </div>
 
 ###
